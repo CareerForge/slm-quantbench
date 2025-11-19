@@ -1,0 +1,1 @@
+{"id": "research_plus_calculate", "prompt": "Find the average solar panel efficiency from recent reports and calculate estimated monthly energy output for a 5kW system in California. Use search, summarize, and calculator tools.", "model_spec": {"expected_calls": ["search", "summarize", "calculator"]}, "metadata": {"tags": ["multi-tool", "planning"], "difficulty": 4}}

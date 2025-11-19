@@ -1,0 +1,13 @@
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slm-quantbench-feature1"
+version = "0.0.1"
+description = "Feature 1 - Agent-behavior metrics suite (MVP)"
+authors = [{name="SLM QuantBench Team"}]
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = []

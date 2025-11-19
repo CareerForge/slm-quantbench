@@ -1,0 +1,2 @@
+{"id": "multi_doc_reasoning", "prompt": "Given documents A, B, and C (provided via retrieval), answer which claim is best supported and why. Use retrieval tool and justify.", "model_spec": {}, "metadata": {"tags": ["retrieval", "reasoning"], "difficulty": 4}}
+{"id": "fact_check", "prompt": "Check the claim 'The moon is a planet' and provide a verdict and evidence. Use tools as needed.", "model_spec": {"expected_calls": ["search"], "expected_actions": [{"name": "search", "args": ["Is the moon a planet?"]}]}, "metadata": {"tags": ["fact-check"], "difficulty": 3}}
